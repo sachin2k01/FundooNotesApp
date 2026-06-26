@@ -35,7 +35,7 @@ Fundoo Notes is a Google Keep-inspired note-taking application built with React.
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/FundooNotes.git
+git clone https://github.com/sachin2k01/FundooNotes.git
 ```
 
 Navigate to the project:
